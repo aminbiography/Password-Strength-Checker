@@ -705,7 +705,10 @@ flowchart TD
 ```text
 Password-Strength-Checker/
 │
-└── index.html
+├── index.html
+├── style.css
+├── script.js
+└── README.md
 ```
 
 ### File Responsibilities
