@@ -912,7 +912,7 @@ These are proposed enhancements and are not part of the current implementation.
 - GitHub: [aminbiography](https://github.com/aminbiography/)
 - Project Repository: [Password-Strength-Checker](https://github.com/aminbiography/Password-Strength-Checker)
 
----
+--- 
 
 #PasswordStrengthChecker #PasswordSecurity #CyberSecurity #InformationSecurity #PasswordValidation #PasswordComplexity #Python #PyScript #JavaScript #HTML5 #CSS3 #RegularExpressions #Regex #WebAssembly #DOMManipulation #ClientSideValidation #SecurityAwareness #CredentialSecurity #CyberThreatIntelligence #WebDevelopment #FrontendDevelopment #CodingExploration #ResearchProject #MohammadAminulIslam
 
