@@ -1,7 +1,8 @@
 /*
  * Password Strength Checker
  * Client-side validation and button event handlers.
- */
+ * Author: Mohammad Aminul Islam
+*/
 
 // Function to check the password strength
         function checkPasswordStrength(password) {
