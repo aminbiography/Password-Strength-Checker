@@ -917,3 +917,11 @@ These are proposed enhancements and are not part of the current implementation.
 #PasswordStrengthChecker #PasswordSecurity #CyberSecurity #InformationSecurity #PasswordValidation #PasswordComplexity #Python #PyScript #JavaScript #HTML5 #CSS3 #RegularExpressions #Regex #WebAssembly #DOMManipulation #ClientSideValidation #SecurityAwareness #CredentialSecurity #CyberThreatIntelligence #WebDevelopment #FrontendDevelopment #CodingExploration #ResearchProject #MohammadAminulIslam
 
 ---
+
+## Contributors
+
+<a href="https://github.com/aminbiography">
+  <img src="https://github.com/aminbiography.png" width="80" alt="aminbiography">
+</a>
+
+**[aminbiography](https://github.com/aminbiography)**
