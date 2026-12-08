@@ -918,10 +918,3 @@ These are proposed enhancements and are not part of the current implementation.
 
 ---
 
-## Contributors
-
-<a href="https://github.com/aminbiography">
-  <img src="https://github.com/aminbiography.png" width="80" alt="aminbiography">
-</a>
-
-**[aminbiography](https://github.com/aminbiography)**
